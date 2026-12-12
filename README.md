@@ -82,16 +82,13 @@ To transform raw Airbnb listings and reviews data into a clean, 3-page executive
 ## 5. Screenshots / Demos
 
 ### Page 1: Overview Dashboard
-![Overview Dashboard](Overview_Dashboard.png)
+![Overview Dashboard](https://github.com/amitGusai-dev/Airbnb-Dashboard/blob/main/airbnb-overview-page.png)
 
 ### Page 2: City & Ratings Analysis
-![City and Ratings Dashboard](City_Ratings_Dashboard.png)
+![City and Ratings Dashboard](https://github.com/amitGusai-dev/Airbnb-Dashboard/blob/main/ratings-page.png)
 
 ### Page 3: Reviews, Host Trust & Seasonality
-![Reviews and Seasonality Dashboard](Reviews_Seasonality_Dashboard.png)
-
-### Data Model View
-![Data Model View](Data_Model.png)
+![Reviews and Seasonality Dashboard](https://github.com/amitGusai-dev/Airbnb-Dashboard/blob/main/reviews-page.png)
 
 ---
 
